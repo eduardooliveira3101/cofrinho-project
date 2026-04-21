@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Cofrinho - Demo</title>
+    <link rel="stylesheet" href="styles/index.css" />
+  </head>
+  <body>
+    <main class="wrap">
+      <section class="pigBank-area">
+        <div class="pigBank" aria-hidden="true">
+          <div class="ear"></div>
+          <div class="eye"></div>
+          <div class="snout">
+            <div class="nostril"></div>
+          </div>
+          <div class="slot"></div>
+        </div>
+
+        <form>
+          <input
+            id="amount"
+            name="amount"
+            type="text"
+            step="0.01"
+            min="0"
+            placeholder="R$ 0,00"
+            aria-label="Valor a adicionar"
+          />
+          <button id="addBtn" type="submit">Adicionar</button>
+        </form>
+
+        <div class="result">
+          <div class="label">Economia acumulada</div>
+          <span class="total" id="total">R$ 0,00</span>
+        </div>
+        <div class="history" aria-live="polite" aria-atomic="true">
+          <div class="history-label">Histórico</div>
+          <ul id="history" class="history-list"></ul>
+        </div>
+        <div class="history-label">Remova com um duplo clique</div>
+      </section>
+    </main>
+
+    <script src="./js/script.js"></script>
+  </body>
+</html>

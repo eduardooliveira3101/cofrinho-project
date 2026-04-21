@@ -1,0 +1,32 @@
+.history {
+  margin-top: 1.125em; /* 18px */
+  width: 100%;
+}
+
+.history-label {
+  font-size: 0.8125em; /* 13px */
+  color: #6b6f76;
+  margin-bottom: 0.5em; /* 8px */
+}
+
+.history-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5em; /* 8px */
+  max-height: 13.75em; /* 220px */
+  overflow: auto;
+  padding: 0.5em; /* 8px */
+}
+
+.history-list li {
+  background: var(--card-bg);
+  padding: 0.625em 0.75em; /* 10px 12px */
+  border-radius: 0.625em; /* 10px */
+  box-shadow: 0 0.375em 1em rgba(20, 30, 60, 0.04); /* 6px 16px */
+  font-size: 0.875em; /* 14px */
+  color: var(--text);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}

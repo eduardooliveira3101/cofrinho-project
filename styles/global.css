@@ -1,0 +1,46 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg: #f5f7fb;
+  --pink1: #ff9bb3;
+  --pink2: #ff6f91;
+  --accent: #ffd166;
+  --card-bg: #fff;
+  --text: #222;
+}
+
+body {
+  font-family:
+    Inter,
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    "Helvetica Neue",
+    Arial;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text);
+  padding-inline: 2em;
+  padding-block: 5em;
+}
+
+@media (max-width: 51.25em) {
+  body {
+    font-family:
+      Inter,
+      system-ui,
+      -apple-system,
+      "Segoe UI",
+      Roboto,
+      "Helvetica Neue",
+      Arial;
+
+    padding-block: 2em;
+  }
+}
